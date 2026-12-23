@@ -3,8 +3,8 @@
   "training_device": "cpu",
   "inference_device": "cpu",
   "training_fingerprint": "3799f761f1999419f418c6eac977c8ee47ad0c0dfd91c36b3dd34ad8e26531a5",
-  "reuse_status": "trained",
-  "validation_only": false,
+  "reuse_status": "reused",
+  "validation_only": true,
   "threshold": 0.13,
   "parameters": {
     "model__learning_rate": 0.1,
@@ -164,9 +164,12 @@
   "top20_lift": 3.2114351057747283,
   "test_prevalence": 0.19249394673123488,
   "gate_passed": true,
-  "run_id": "485274e0f4904e7099577035b15b55a4",
+  "run_id": "25303fe8d0434af6a6705ff2f6c5b266",
   "dataset_sha256": "3f891d5fbaa3a38a4e74d4cc08be7ce6261f9c193c71535508deec9617dca4da",
-  "training_commit": "colab-local",
+  "training_commit": "5f2fe31c0efebbb2c3def72007e426b40f07b548",
   "warning": "Historical package propensity, not proven wellness-specific or causal uplift.",
-  "model_sha256": "2d7b345e65b46b95e87cb92c2e752d2e903f661fe87b978487f990a563860189"
+  "model_sha256": "2d7b345e65b46b95e87cb92c2e752d2e903f661fe87b978487f990a563860189",
+  "original_training_fingerprint": "3799f761f1999419f418c6eac977c8ee47ad0c0dfd91c36b3dd34ad8e26531a5",
+  "original_training_commit": "colab-local",
+  "original_training_run_id": "485274e0f4904e7099577035b15b55a4"
 }
